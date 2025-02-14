@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pook</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/StylePage.css">
+    <style>
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div id="welcome-section" class="section active">
+        <h1 class="hey-poogie">HEY POOGIEEE!!</h1>
+        <div class="cat-and-button">
+            <div class="hello-cat">
+                <img src="gifs/hello.webp" alt="Hello Cat">
+            </div>
+            <div class="buttons">
+                <a href="#hi-page"><button class="hello-button">Say Hiiii!</button></a>
+                <a href="#ignore-page"><button class="ignore-button">Ignore</button></a>
+            </div>
+        </div>
+    </div>
+
+    <div id="hi-page" class="section">
+        <p class="yay-line">YAYY!! pookie's Hereee</p>
+        <div class="dancing-cat">
+            <img src="gifs/dancing white cat.webp" alt="Dancing Cat">
+        </div>
+        <a href="#miss-you-page"><button class="continue-button">Continue</button></a>
+    </div>
+
+    <div id="ignore-page" class="section">
+        <h1 class="dont-go-poog">WAIT, DON'T GO!</h1>
+        <p class="try-again">Let's try that again now shall we.....</p>
+        <div class="cat-and-button">
+            <div class="plop-cat">
+                <img class="plop-gif" src="gifs/plop-cat.gif" alt="Sad Cat">
+            </div>
+            <div class="buttons">
+                <a href="#hi-page"><button class="back-button">Stay</button></a>
+            </div>
+        </div>
+    </div>
+
+    <div id="miss-you-page" class="section">
+        <p class="mished-you">I mished u pookiee &#9829;</p>
+        <div>
+            <img class="miss-you-gif" src="gifs/crying-cat.webp" alt="mishy Cat">
+        </div>
+        <a href="#guess-page"><button class="miss-you-button">I mished you too!</button></a>
+    </div>
+
+    <div id="guess-page" class="section">
+        <p class="tell-you-line">I just wanted to tell you...</p>
+        <div>
+            <img class="pat-gif" src="gifs/patting cats.gif">
+        </div>
+        <a href="#love-page"><button class="tell-you-button">Continue</button></a>
+    </div>
+
+    <div id="love-page" class="section">
+        <p class="love-you">&#9829; I love u sooo meowch &#9829;</p>
+        <div>
+            <img class="love-gif" src="gifs/i-love-u.webp" alt="love Cat">
+        </div>
+        <div class="love-you-buttons">
+            <a href="#ask-page"><button class="love-button">Say i love you too</button></a>
+            <a href="#jerk-page"><button class="jerk-button">Be a jerk and eat shit</button></a>
+        </div>
+    </div>
+
+    <div id="ask-page" class="section">
+        <p class="ask-question">Hehe, Now i wanna ask youuu..</p>
+        <div>
+            <img class="jump-gif" src="gifs/jumping cat.webp">
+        </div>
+        <a href="#farting-page"><button class="no-choice-button">No choice but to continue</button></a>
+    </div>
+
+    <div id="jerk-page" class="section">
+        <p class="piece-of-shit">YA PIECE OF SHIT! SAY I LOVE YOU BACK!!</p>
+        <div class="threatening-cats">
+            <img class="angry-cat" src="gifs/dandelier-angry-cat-cartoon.webp">
+            <img class="dustbin-throw" src="gifs/dustbin-throw.gif">
+        </div>
+        <a href="#ask-page"><button class="prevent-murder-button">Say I love you to prevent murder</button></a>
+    </div>
+
+    <div id="farting-page" class="section">
+        <p class="fart-together">If you would like to Fartt together... &#9734;</p>
+        <div>
+            <img class="farting-gif" src="gifs/farting.webp">
+        </div>
+        <a href="#valentine-page"><button class="fart-button">Fart loudly and continue</button></a>
+    </div>
+
+    <div id="valentine-page" class="section">
+        <p class="be-valentine">And be my Valentinee??</p>
+        <div>
+            <img class="valentine-gif" src="gifs/please-peach.webp">
+        </div>
+        <p class="fart-line">and maybe fart on each other's face tooo??</p>
+        <a href="#yesss-page"><button class="yes-button">SAY YESSS</button></a>
+        <a href="#rejected-page"><button class="no-button">Just try saying no and see what happens</button></a>
+    </div>
+
+    <div id="yesss-page" class="section">
+        <p class="accepted-proposal">&#9829; &#9829; Yippeee!! Me sho Happieee!! &#9829; &#9829;</p>
+        <p class="kissies-line">Here'sh some kissies for yaa</p>
+        <div>
+            <img class="kissing-gif" src="gifs/kissing cats.gif">
+        </div>
+        <a href="#flowers-page"><button class="one-last-button">One last Smelly Fart, let's goo!</button></a>
+    </div>
+
+    <div id="rejected-page" class="section">
+        <p class="try-rejecting">Go Ahead, Try Rejecting Me.</p>
+        <div class="proposal-rejected">
+            <img class="knife-gif" src="gifs/knife-cat.webp">
+            <a href="#yesss-page"><button class="accept-defeat-button">Accept defeat cuz there ain no way you're getting out of this alive</button></a>
+        </div>
+    </div>
+
+    <div id="flowers-page" class="section">
+        <p class="flowers-line">&#9829; Here you go! You deserve some flowers for being such a goood boiii&#9829;</p>
+        <div class="flowering-cats">
+            <img class="flobby-cat" src="gifs/flobby-gray-cat.webp">
+            <img class="flowers-gif" src="gifs/flowers-cat.gif">
+        </div>
+        <p class="ps-line">PS: Try escaping and see what happens &#x2020;</p>
+        <a href="#welcome-section"><button class="fin-button">FIN</button></a>
+    </div>
+
+    <script>
+        function updatePageView() {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.remove('active'));
+
+            let hash = window.location.hash.substring(1);
+            if (!hash) hash = 'welcome-section'; // Default to welcome page
+
+            const activeSection = document.getElementById(hash);
+            if (activeSection) activeSection.classList.add('active');
+        }
+
+        // Update page view when hash changes
+        window.addEventListener('hashchange', updatePageView);
+        window.addEventListener('DOMContentLoaded', updatePageView);
+    </script>
+</body>
+</html>
+
+
+
